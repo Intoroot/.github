@@ -28,4 +28,5 @@ Making software free doesn't mean development is free. We sustain our work throu
 
 - 🌐 [intoroot.com](https://intoroot.com)
 - 📧 [hi@intoroot.com](mailto:hi@intoroot.com)
+- 💼 [LinkedIn](https://www.linkedin.com/company/intoroot)
 - 𝕏 [@intoroot](https://x.com/intoroot)
