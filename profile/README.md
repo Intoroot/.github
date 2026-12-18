@@ -6,7 +6,7 @@ Intoroot is an independent software company building thoughtful software product
 
 | Product | Description | Status |
 |---------|-------------|--------|
-| [Askbrief](https://github.com/intoroot/briefkit) | Structured client briefs for freelancers and agencies | In Development |
+| [Askbrief](https://github.com/intoroot/askbrief) | Open-source client briefing and project management | In Development |
 
 ## Our Principles
 
