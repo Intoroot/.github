@@ -14,7 +14,7 @@ Useful, ready-made resources for people who build for the web, with more to come
 
 | Resource | Description | Status |
 |----------|-------------|--------|
-| [AI Workspace UI](https://intoroot.com/resources/ai-workspace-ui) | An AI assistant interface for React and Tailwind CSS | Coming soon |
+| [AI Workspace UI](https://intoroot.com/resources/ai-workspace-ui) | An AI assistant interface for React and Tailwind CSS | Available now |
 
 [Browse all resources](https://intoroot.com/resources)
 
