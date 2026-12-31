@@ -7,7 +7,7 @@ Intoroot is an independent digital studio. We build open-source tools, practical
 | Product | Description | Status |
 |---------|-------------|--------|
 | [Askbrief](https://github.com/Intoroot/askbrief) | Client briefs, submissions, and projects in one place. Open source and free to self-host. | Available now |
-| [Rootmason](https://github.com/Intoroot/rootmason) | Build web apps, websites, and UI templates with your own AI. Open source and runs on your computer. | Available now |
+| [Rootmason](https://intoroot.com/products/rootmason) | Build web apps, websites, and UI templates with your own AI. Runs on your computer. | Coming soon |
 
 ## Resources
 
